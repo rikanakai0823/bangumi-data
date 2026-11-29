@@ -1,0 +1,26 @@
+{
+  "id": "381jqz4rb0",
+  "category": "theater",
+  "title": "日本の話芸　立川志らく　落語「笠碁」",
+  "fullTitle": "日本の話芸　立川志らく　落語「笠碁」🈖🈑",
+  "detail": "立川志らくさんの落語「笠碁」をお送りします（令和８年９月４日（金）東京・ルネこだいらで収録）",
+  "start": 1795928400000,
+  "end": 1795930200000,
+  "seconds": 1800,
+  "channel": {
+    "type": "GR",
+    "channel": "26",
+    "name": "ＮＨＫＥテレ３東京",
+    "id": "1i52rvu",
+    "sid": 1034,
+    "nid": 32737,
+    "hasLogoData": true,
+    "n": 4
+  },
+  "subTitle": "笠碁",
+  "episode": 1,
+  "flags": [
+    "解",
+    "字"
+  ]
+}
