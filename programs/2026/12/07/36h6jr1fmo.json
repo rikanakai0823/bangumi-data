@@ -3,10 +3,14 @@
   "category": "information",
   "title": "ショップジャパン",
   "fullTitle": "ショップジャパン🅂",
-  "detail": "",
+  "detail": "◇番組内容\nソイリッチウルトラマルチ　０１２０－４４－００２７",
   "start": 1796594400000,
   "end": 1796596200000,
   "seconds": 1800,
+  "description": "",
+  "extra": {
+    "番組内容": "ソイリッチウルトラマルチ　０１２０－４４－００２７"
+  },
   "channel": {
     "type": "GR",
     "channel": "32",

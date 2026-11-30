@@ -1,12 +1,16 @@
 {
   "id": "36h6jr1fm3",
-  "category": "etc",
-  "title": "ＴＶショッピング",
-  "fullTitle": "ＴＶショッピング🅂",
-  "detail": "",
+  "category": "information",
+  "title": "ＴＶショッピング・森永製菓　ＴＶショッピング",
+  "fullTitle": "ＴＶショッピング・森永製菓　ＴＶショッピング🅂",
+  "detail": "コレ買い！グッドセレクション\n◇番組内容\nおいしい青汁　０１２０－６７０３２６",
   "start": 1796572800000,
   "end": 1796574600000,
   "seconds": 1800,
+  "description": "コレ買い！グッドセレクション",
+  "extra": {
+    "番組内容": "おいしい青汁　０１２０－６７０３２６"
+  },
   "channel": {
     "type": "GR",
     "channel": "32",
