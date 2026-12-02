@@ -1,12 +1,16 @@
 {
   "id": "36h6jr1fpv",
-  "category": "etc",
-  "title": "ＴＶショッピング",
-  "fullTitle": "ＴＶショッピング🅂",
-  "detail": "",
+  "category": "information",
+  "title": "ＴＶショッピング・あじかんテレビショッピング",
+  "fullTitle": "ＴＶショッピング・あじかんテレビショッピング🅂",
+  "detail": "◇番組内容\nごぼうのおかげ　０１２０－４４４－１７０",
   "start": 1796774400000,
   "end": 1796776200000,
   "seconds": 1800,
+  "description": "",
+  "extra": {
+    "番組内容": "ごぼうのおかげ　０１２０－４４４－１７０"
+  },
   "channel": {
     "type": "GR",
     "channel": "32",
