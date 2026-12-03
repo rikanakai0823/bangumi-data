@@ -3,10 +3,15 @@
   "category": "music",
   "title": "洋楽天国＋",
   "fullTitle": "洋楽天国＋",
-  "detail": "洋楽の最新ミュージック・ビデオをはじめ話題の作品をノンジャンルで紹介。またアーティストのインタビューやライブ映像などもお届けします！",
+  "detail": "洋楽の最新ミュージック・ビデオをはじめ話題の作品をノンジャンルで紹介。またアーティストのインタビューやライブ映像などもお届けします！\n◇番組内容１\n【MINA OKABE特集】\r\n \"Always Hurts\"\r\n\"It's A New Day(Lyric Video)\"\r\n\"Dancing Around The Truth\"\n◇番組内容２\nJOHN LEGEND feat. PHARRELL WILLIAMS\"Fireflies\"\r\nSLAYYYTER\"crank 2\"\r\nGRETA VAN FLEET\"Call My Own (Visualizer)\"",
   "start": 1796652000000,
   "end": 1796653800000,
   "seconds": 1800,
+  "description": "洋楽の最新ミュージック・ビデオをはじめ話題の作品をノンジャンルで紹介。またアーティストのインタビューやライブ映像などもお届けします！",
+  "extra": {
+    "番組内容１": "【MINA OKABE特集】\r\n \"Always Hurts\"\r\n\"It's A New Day(Lyric Video)\"\r\n\"Dancing Around The Truth\"",
+    "番組内容２": "JOHN LEGEND feat. PHARRELL WILLIAMS\"Fireflies\"\r\nSLAYYYTER\"crank 2\"\r\nGRETA VAN FLEET\"Call My Own (Visualizer)\""
+  },
   "channel": {
     "type": "GR",
     "channel": "31",
