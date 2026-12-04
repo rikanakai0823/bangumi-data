@@ -1,0 +1,25 @@
+{
+  "id": "381jqz0maa",
+  "category": "variety",
+  "title": "ビストロボイス",
+  "fullTitle": "ビストロボイス🈑",
+  "detail": "",
+  "start": 1797076800000,
+  "end": 1797078600000,
+  "seconds": 1800,
+  "channel": {
+    "type": "GR",
+    "channel": "26",
+    "name": "ＮＨＫＥテレ１東京",
+    "id": "1i52rvs",
+    "sid": 1032,
+    "nid": 32737,
+    "hasLogoData": true,
+    "n": 2
+  },
+  "subTitle": "",
+  "episode": 1,
+  "flags": [
+    "字"
+  ]
+}
