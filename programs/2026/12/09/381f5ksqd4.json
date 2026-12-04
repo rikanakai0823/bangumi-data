@@ -1,12 +1,16 @@
 {
   "id": "381f5ksqd4",
   "category": "information",
-  "title": "＃ＮＨＫ",
-  "fullTitle": "＃ＮＨＫ",
-  "detail": "",
+  "title": "＃ＮＨＫ　クマ防災ソングと「うたってまなぼ」",
+  "fullTitle": "＃ＮＨＫ　クマ防災ソングと「うたってまなぼ」",
+  "detail": "◇出演者\n【アナウンサー】川口由梨香",
   "start": 1796816520000,
   "end": 1796816700000,
   "seconds": 180,
+  "description": "",
+  "extra": {
+    "出演者": "【アナウンサー】川口由梨香"
+  },
   "channel": {
     "type": "GR",
     "channel": "27",
@@ -17,7 +21,7 @@
     "hasLogoData": true,
     "n": 0
   },
-  "subTitle": "",
+  "subTitle": "うたってまなぼ",
   "episode": 1,
   "flags": []
 }
