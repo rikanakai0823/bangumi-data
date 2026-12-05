@@ -1,0 +1,23 @@
+{
+  "id": "3826py5jqf",
+  "category": "sports",
+  "title": "ウイニング競馬",
+  "fullTitle": "ウイニング競馬",
+  "detail": "【中山】１０Ｒ鹿島特別\r\n　　　　１１ＲステイヤーズＳ（ＧⅡ）\r\n【阪神】１１Ｒ鳴尾記念（ＧⅢ）\r\n【中京】１１Ｒ飛騨ステークス",
+  "start": 1796450400000,
+  "end": 1796454000000,
+  "seconds": 3600,
+  "channel": {
+    "type": "GR",
+    "channel": "23",
+    "name": "テレ東２",
+    "id": "1i5dhpt",
+    "sid": 1073,
+    "nid": 32742,
+    "hasLogoData": true,
+    "n": 27
+  },
+  "subTitle": "中山",
+  "episode": 1,
+  "flags": []
+}
