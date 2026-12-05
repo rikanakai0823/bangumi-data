@@ -1,0 +1,25 @@
+{
+  "id": "36h6jr1fy0",
+  "category": "sports",
+  "title": "Ｔリーグ中継・ノジマＴリーグ　Ｔ．Ｔ彩たま  ×　金沢ポート",
+  "fullTitle": "Ｔリーグ中継・ノジマＴリーグ　Ｔ．Ｔ彩たま  ×　金沢ポート🅂",
+  "detail": "",
+  "start": 1797159600000,
+  "end": 1797166800000,
+  "seconds": 7200,
+  "channel": {
+    "type": "GR",
+    "channel": "32",
+    "name": "テレ玉１",
+    "id": "1hes13s",
+    "sid": 29752,
+    "nid": 32295,
+    "hasLogoData": true,
+    "n": 12
+  },
+  "subTitle": "",
+  "episode": 1,
+  "flags": [
+    "S"
+  ]
+}
