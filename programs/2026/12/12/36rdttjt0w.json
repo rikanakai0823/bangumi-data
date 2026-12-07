@@ -3,10 +3,14 @@
   "category": "music",
   "title": "伊藤政則のＲＯＣＫ　ＣＩＴＹ",
   "fullTitle": "伊藤政則のＲＯＣＫ　ＣＩＴＹ",
-  "detail": "▽音楽評論家・伊藤政則がおくる洋楽の最新情報番組",
+  "detail": "▽音楽評論家・伊藤政則がおくる洋楽の最新情報番組\n◇番組内容\nOZZY OSBOURNE / Mama, I'm Coming Home(Back To The Beginning Live)\r\nBRUCE DICKINSON インタビュー\r\nIRON MAIDEN / The Number Of The Beast\r\nBRUCE DICKINSON / Speaking In Tongues\r\nBULLET FOR MY VALENTINE / I Don’t Trust Tomorrow ft. Will Ramos",
   "start": 1797084000000,
   "end": 1797085800000,
   "seconds": 1800,
+  "description": "▽音楽評論家・伊藤政則がおくる洋楽の最新情報番組",
+  "extra": {
+    "番組内容": "OZZY OSBOURNE / Mama, I'm Coming Home(Back To The Beginning Live)\r\nBRUCE DICKINSON インタビュー\r\nIRON MAIDEN / The Number Of The Beast\r\nBRUCE DICKINSON / Speaking In Tongues\r\nBULLET FOR MY VALENTINE / I Don’t Trust Tomorrow ft. Will Ramos"
+  },
   "channel": {
     "type": "GR",
     "channel": "31",
