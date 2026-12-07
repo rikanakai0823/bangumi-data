@@ -1,12 +1,16 @@
 {
   "id": "36h6jr1fu7",
-  "category": "etc",
-  "title": "ＴＶショッピング",
-  "fullTitle": "ＴＶショッピング🅂",
-  "detail": "",
+  "category": "information",
+  "title": "ＴＶショッピング・自然食研テレビショッピング",
+  "fullTitle": "ＴＶショッピング・自然食研テレビショッピング🅂",
+  "detail": "◇番組内容\nしじみ習慣",
   "start": 1796972400000,
   "end": 1796974200000,
   "seconds": 1800,
+  "description": "",
+  "extra": {
+    "番組内容": "しじみ習慣"
+  },
   "channel": {
     "type": "GR",
     "channel": "32",

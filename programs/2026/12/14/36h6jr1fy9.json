@@ -1,12 +1,16 @@
 {
   "id": "36h6jr1fy9",
-  "category": "etc",
-  "title": "ＴＶショッピング",
-  "fullTitle": "ＴＶショッピング🅂",
-  "detail": "",
+  "category": "information",
+  "title": "ＴＶショッピング・コレ買い！グッドセレクション",
+  "fullTitle": "ＴＶショッピング・コレ買い！グッドセレクション🅂",
+  "detail": "◇番組内容\nビフィコロンＳ　０１２０－５３３６３３",
   "start": 1797177600000,
   "end": 1797179400000,
   "seconds": 1800,
+  "description": "",
+  "extra": {
+    "番組内容": "ビフィコロンＳ　０１２０－５３３６３３"
+  },
   "channel": {
     "type": "GR",
     "channel": "32",

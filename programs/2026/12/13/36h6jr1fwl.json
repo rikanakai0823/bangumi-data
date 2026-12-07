@@ -1,8 +1,8 @@
 {
   "id": "36h6jr1fwl",
-  "category": "etc",
-  "title": "お買い物ナビ",
-  "fullTitle": "お買い物ナビ🅂",
+  "category": "information",
+  "title": "お買い物ナビ・ガールズハッピースタイル",
+  "fullTitle": "お買い物ナビ・ガールズハッピースタイル",
   "detail": "",
   "start": 1797091200000,
   "end": 1797093000000,
@@ -19,7 +19,5 @@
   },
   "subTitle": "",
   "episode": 1,
-  "flags": [
-    "S"
-  ]
+  "flags": []
 }

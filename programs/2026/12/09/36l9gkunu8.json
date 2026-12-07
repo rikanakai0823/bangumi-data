@@ -1,12 +1,17 @@
 {
   "id": "36l9gkunu8",
   "category": "music",
-  "title": "ＭＵＳＩＣ　ＢＬＩＳＳ　＃２８",
-  "fullTitle": "ＭＵＳＩＣ　ＢＬＩＳＳ　＃２８",
-  "detail": " ",
+  "title": "ＭＵＳＩＣ　ＢＬＩＳＳ",
+  "fullTitle": "ＭＵＳＩＣ　ＢＬＩＳＳ",
+  "detail": "世界一のシンガーとダンサー、さてあなたはどちらになりたい？出演者もダンサー派とシンガー派に別れて真剣トーク！\n◇番組内容\nMAIN MC 【濱口優】ASSISTANT【宮崎寿々佳】スタジオから【生歌ライブ】でお届けする、明日へと羽ばたくアーティスト応援番組。Yes! Music MUSICBLISS\n◇出演者\n出演者：濱口優、宮崎寿々佳、卯乃花梨、ミレイちゃん、Lexari?R、rewrite",
   "start": 1796747400000,
   "end": 1796749200000,
   "seconds": 1800,
+  "description": "世界一のシンガーとダンサー、さてあなたはどちらになりたい？出演者もダンサー派とシンガー派に別れて真剣トーク！",
+  "extra": {
+    "番組内容": "MAIN MC 【濱口優】ASSISTANT【宮崎寿々佳】スタジオから【生歌ライブ】でお届けする、明日へと羽ばたくアーティスト応援番組。Yes! Music MUSICBLISS",
+    "出演者": "出演者：濱口優、宮崎寿々佳、卯乃花梨、ミレイちゃん、Lexari?R、rewrite"
+  },
   "channel": {
     "type": "GR",
     "channel": "30",
@@ -18,6 +23,6 @@
     "n": 9
   },
   "subTitle": "",
-  "episode": 28,
+  "episode": 1,
   "flags": []
 }
