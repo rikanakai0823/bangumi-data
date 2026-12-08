@@ -1,12 +1,17 @@
 {
   "id": "36l9gkuoxy",
   "category": "hobby",
-  "title": "週刊バイクＴＶ　＃１１８１",
-  "fullTitle": "週刊バイクＴＶ🈞　＃１１８１",
-  "detail": " ",
+  "title": "週刊バイクＴＶ▽バイクショップ探訪　モトラッド八千代編①",
+  "fullTitle": "週刊バイクＴＶ🈞▽バイクショップ探訪　モトラッド八千代編①",
+  "detail": "REIとアミューは千葉県八千代市にあるBMW　モトラッド八千代に潜入し、今年話題となったバイク「Ｆ４５０ＧＳ」を徹底リポート！人気を集めた理由は？\n◇番組内容\nバイク本来の持っている自由な楽しさや素晴らしさを、ライダーだけでなく、バイクに乗ったことない方にもお伝えするバイク情報番組。https://www.youtube.com/channel/UCqdy2xfQdahkp5JkhFqIXRQ/featured\n◇出演者\nREI　木村亜美　葉月美優",
   "start": 1797069600000,
   "end": 1797071400000,
   "seconds": 1800,
+  "description": "REIとアミューは千葉県八千代市にあるBMW　モトラッド八千代に潜入し、今年話題となったバイク「Ｆ４５０ＧＳ」を徹底リポート！人気を集めた理由は？",
+  "extra": {
+    "番組内容": "バイク本来の持っている自由な楽しさや素晴らしさを、ライダーだけでなく、バイクに乗ったことない方にもお伝えするバイク情報番組。https://www.youtube.com/channel/UCqdy2xfQdahkp5JkhFqIXRQ/featured",
+    "出演者": "REI　木村亜美　葉月美優"
+  },
   "channel": {
     "type": "GR",
     "channel": "30",
@@ -17,8 +22,8 @@
     "hasLogoData": true,
     "n": 9
   },
-  "subTitle": "",
-  "episode": 118,
+  "subTitle": "Ｆ４５０ＧＳ",
+  "episode": 1,
   "flags": [
     "再"
   ]
