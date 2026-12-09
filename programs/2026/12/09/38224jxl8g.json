@@ -1,0 +1,23 @@
+{
+  "id": "38224jxl8g",
+  "category": "information",
+  "title": "まいにちテレ朝クイズ",
+  "fullTitle": "まいにちテレ朝クイズ",
+  "detail": "今日放送の番組から、毎日４択クイズを出題する番組「まいにちテレ朝クイズ」。正解して、テレ朝コインを獲得＆豪華プレゼントに応募しよう！",
+  "start": 1796792100000,
+  "end": 1796792160000,
+  "seconds": 60,
+  "channel": {
+    "type": "GR",
+    "channel": "24",
+    "name": "テレビ朝日",
+    "id": "1i5bcjt",
+    "sid": 1065,
+    "nid": 32741,
+    "hasLogoData": true,
+    "n": 20
+  },
+  "subTitle": "まいにちテレ朝クイズ",
+  "episode": 1,
+  "flags": []
+}
