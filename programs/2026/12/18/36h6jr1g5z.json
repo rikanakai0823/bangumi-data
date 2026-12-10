@@ -1,0 +1,25 @@
+{
+  "id": "36h6jr1g5z",
+  "category": "news",
+  "title": "埼玉県議会中継🈐",
+  "fullTitle": "埼玉県議会中継🈐🅂",
+  "detail": "一般質問④",
+  "start": 1797591600000,
+  "end": 1797595200000,
+  "seconds": 3600,
+  "channel": {
+    "type": "GR",
+    "channel": "32",
+    "name": "テレ玉１",
+    "id": "1hes13s",
+    "sid": 29752,
+    "nid": 32295,
+    "hasLogoData": true,
+    "n": 12
+  },
+  "subTitle": "",
+  "episode": 1,
+  "flags": [
+    "S"
+  ]
+}
