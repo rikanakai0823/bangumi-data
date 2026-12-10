@@ -3,10 +3,15 @@
   "category": "music",
   "title": "洋楽天国＋",
   "fullTitle": "洋楽天国＋",
-  "detail": "洋楽の最新ミュージック・ビデオをはじめ話題の作品をノンジャンルで紹介。またアーティストのインタビューやライブ映像などもお届けします！",
+  "detail": "洋楽の最新ミュージック・ビデオをはじめ話題の作品をノンジャンルで紹介。またアーティストのインタビューやライブ映像などもお届けします！\n◇番組内容１\n【HMLTD特集】\r\n\"Blitzkrieg\"\r\n\"Umami\"\n◇番組内容２\nFONTAINES D.C.\"Tongue\"\r\nREMI WOLF\"Bottle\"\r\nTATE McRAE\"Housewife\"\r\nRACHEL CHINOURIRI\"One Song Away From Crying\"",
   "start": 1797256800000,
   "end": 1797258600000,
   "seconds": 1800,
+  "description": "洋楽の最新ミュージック・ビデオをはじめ話題の作品をノンジャンルで紹介。またアーティストのインタビューやライブ映像などもお届けします！",
+  "extra": {
+    "番組内容１": "【HMLTD特集】\r\n\"Blitzkrieg\"\r\n\"Umami\"",
+    "番組内容２": "FONTAINES D.C.\"Tongue\"\r\nREMI WOLF\"Bottle\"\r\nTATE McRAE\"Housewife\"\r\nRACHEL CHINOURIRI\"One Song Away From Crying\""
+  },
   "channel": {
     "type": "GR",
     "channel": "31",

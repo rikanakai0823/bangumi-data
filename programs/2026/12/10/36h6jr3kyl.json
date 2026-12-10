@@ -1,0 +1,26 @@
+{
+  "id": "36h6jr3kyl",
+  "category": "information",
+  "title": "情報番組　マチコミ",
+  "fullTitle": "情報番組　マチコミ🅂🈞",
+  "detail": "▽マチコミじゃんけん▽桐生さんのお金の相談室▽【マチリポ】大宮の十日市（とおかまち）から生中継▽高岸占い",
+  "start": 1796904000000,
+  "end": 1796905800000,
+  "seconds": 1800,
+  "channel": {
+    "type": "GR",
+    "channel": "32",
+    "name": "テレ玉１",
+    "id": "1hes13t",
+    "sid": 29753,
+    "nid": 32295,
+    "hasLogoData": true,
+    "n": 13
+  },
+  "subTitle": "マチリポ",
+  "episode": 1,
+  "flags": [
+    "S",
+    "再"
+  ]
+}
