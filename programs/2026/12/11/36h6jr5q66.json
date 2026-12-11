@@ -1,0 +1,25 @@
+{
+  "id": "36h6jr5q66",
+  "category": "sports",
+  "title": "ＲＥＤＳ　ＴＶ　ＧＧＲ",
+  "fullTitle": "ＲＥＤＳ　ＴＶ　ＧＧＲ🅂",
+  "detail": "トップチームリーグ戦・天皇杯＆皇后杯・Ｕ－２１＆ユースプリンスリーグ最終節！試合情報盛りだくさんでお届けします。",
+  "start": 1796997600000,
+  "end": 1796999400000,
+  "seconds": 1800,
+  "channel": {
+    "type": "GR",
+    "channel": "32",
+    "name": "テレ玉２",
+    "id": "1hes13u",
+    "sid": 29754,
+    "nid": 32295,
+    "hasLogoData": true,
+    "n": 14
+  },
+  "subTitle": "",
+  "episode": 1,
+  "flags": [
+    "S"
+  ]
+}
