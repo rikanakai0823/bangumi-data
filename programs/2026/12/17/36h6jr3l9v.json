@@ -1,0 +1,25 @@
+{
+  "id": "36h6jr3l9v",
+  "category": "information",
+  "title": "情報番組　マチコミ（ネット）",
+  "fullTitle": "情報番組　マチコミ（ネット）🅂",
+  "detail": "▽天気▽トレンド調査▽ねこ漫画雑誌「ねことも」の最新号を紹介▽おたより",
+  "start": 1797492600000,
+  "end": 1797494400000,
+  "seconds": 1800,
+  "channel": {
+    "type": "GR",
+    "channel": "32",
+    "name": "テレ玉１",
+    "id": "1hes13t",
+    "sid": 29753,
+    "nid": 32295,
+    "hasLogoData": true,
+    "n": 13
+  },
+  "subTitle": "ねことも",
+  "episode": 1,
+  "flags": [
+    "S"
+  ]
+}

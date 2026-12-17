@@ -3,10 +3,15 @@
   "category": "music",
   "title": "洋楽天国＋",
   "fullTitle": "洋楽天国＋",
-  "detail": "洋楽の最新ミュージック・ビデオをはじめ話題の作品をノンジャンルで紹介。またアーティストのインタビューやライブ映像などもお届けします！",
+  "detail": "洋楽の最新ミュージック・ビデオをはじめ話題の作品をノンジャンルで紹介。またアーティストのインタビューやライブ映像などもお届けします！\n◇番組内容１\n【FCUKERS特集】\r\nFCUKERS\"if you wanna party, come over to my house\"\r\nFCUKERS feat. UFFIE + CASSIUS\"lucky2\"\n◇番組内容２\nFEID, SNOOP DOGG\"GRACIAS X TODO\"\r\nSLEEPY HALLOW\"Dirty Dan\"\r\nTyla\"THAT GIRL\"\r\nH3RIZON\"Arm Candy (Official Lyric Video)\"",
   "start": 1797861600000,
   "end": 1797863400000,
   "seconds": 1800,
+  "description": "洋楽の最新ミュージック・ビデオをはじめ話題の作品をノンジャンルで紹介。またアーティストのインタビューやライブ映像などもお届けします！",
+  "extra": {
+    "番組内容１": "【FCUKERS特集】\r\nFCUKERS\"if you wanna party, come over to my house\"\r\nFCUKERS feat. UFFIE + CASSIUS\"lucky2\"",
+    "番組内容２": "FEID, SNOOP DOGG\"GRACIAS X TODO\"\r\nSLEEPY HALLOW\"Dirty Dan\"\r\nTyla\"THAT GIRL\"\r\nH3RIZON\"Arm Candy (Official Lyric Video)\""
+  },
   "channel": {
     "type": "GR",
     "channel": "31",
