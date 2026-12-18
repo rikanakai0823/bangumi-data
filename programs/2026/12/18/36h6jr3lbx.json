@@ -1,0 +1,25 @@
+{
+  "id": "36h6jr3lbx",
+  "category": "sports",
+  "title": "ＲＥＤＳ　ＴＶ　ＧＧＲ",
+  "fullTitle": "ＲＥＤＳ　ＴＶ　ＧＧＲ🅂",
+  "detail": "年内最後のホームゲーム川崎フロンターレ戦＆Ｕ－２１長崎戦など試合結果を中心にお伝えします。",
+  "start": 1797602400000,
+  "end": 1797604200000,
+  "seconds": 1800,
+  "channel": {
+    "type": "GR",
+    "channel": "32",
+    "name": "テレ玉１",
+    "id": "1hes13t",
+    "sid": 29753,
+    "nid": 32295,
+    "hasLogoData": true,
+    "n": 13
+  },
+  "subTitle": "",
+  "episode": 1,
+  "flags": [
+    "S"
+  ]
+}
