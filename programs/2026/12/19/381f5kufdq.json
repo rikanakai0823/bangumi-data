@@ -1,0 +1,23 @@
+{
+  "id": "381f5kufdq",
+  "category": "news",
+  "title": "ニュース「北海道で震度５強」関連",
+  "fullTitle": "ニュース「北海道で震度５強」関連",
+  "detail": "",
+  "start": 1797616800000,
+  "end": 1797624000000,
+  "seconds": 7200,
+  "channel": {
+    "type": "GR",
+    "channel": "27",
+    "name": "ＮＨＫ総合２・東京",
+    "id": "1i50mpt",
+    "sid": 1025,
+    "nid": 32736,
+    "hasLogoData": true,
+    "n": 1
+  },
+  "subTitle": "北海道で震度５強",
+  "episode": 1,
+  "flags": []
+}
