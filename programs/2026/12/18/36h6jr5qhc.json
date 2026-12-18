@@ -1,0 +1,25 @@
+{
+  "id": "36h6jr5qhc",
+  "category": "information",
+  "title": "情報番組　マチコミ（ネット）",
+  "fullTitle": "情報番組　マチコミ（ネット）🅂",
+  "detail": "▽スペシャルパーソナリティはレジェンド・デビット伊東！＆平田風果▽天気▽【マチリポ】ところざわサクラタウンから生中継▽モノづくり現場潜入特番を紹介▽おたより",
+  "start": 1797579000000,
+  "end": 1797580800000,
+  "seconds": 1800,
+  "channel": {
+    "type": "GR",
+    "channel": "32",
+    "name": "テレ玉２",
+    "id": "1hes13u",
+    "sid": 29754,
+    "nid": 32295,
+    "hasLogoData": true,
+    "n": 14
+  },
+  "subTitle": "マチリポ",
+  "episode": 1,
+  "flags": [
+    "S"
+  ]
+}
