@@ -1,0 +1,25 @@
+{
+  "id": "38224jxndt",
+  "category": "information",
+  "title": "はい！テレビ朝日です",
+  "fullTitle": "はい！テレビ朝日です🈑",
+  "detail": "テレビ朝日系列２４局が選んだ第３２回プログレス賞の最優秀賞に選ばれた朝日放送テレビと奨励賞の長崎文化放送の制作番組をダイジェストでお送りします。（前編）",
+  "start": 1797710400000,
+  "end": 1797711600000,
+  "seconds": 1200,
+  "channel": {
+    "type": "GR",
+    "channel": "24",
+    "name": "テレビ朝日",
+    "id": "1i5bcjt",
+    "sid": 1065,
+    "nid": 32741,
+    "hasLogoData": true,
+    "n": 20
+  },
+  "subTitle": "",
+  "episode": 32,
+  "flags": [
+    "字"
+  ]
+}
