@@ -3,10 +3,14 @@
   "category": "music",
   "title": "伊藤政則のＲＯＣＫ　ＣＩＴＹ",
   "fullTitle": "伊藤政則のＲＯＣＫ　ＣＩＴＹ",
-  "detail": "▽音楽評論家・伊藤政則がおくる洋楽の最新情報番組",
+  "detail": "▽音楽評論家・伊藤政則がおくる洋楽の最新情報番組\n◇番組内容\nBLACK SABBATH / Paranoid (Live From Back To The Beginning)\r\nSLASH FT. MYLES KENNEDY & THE CONSPIRATORS / Flying Blind\r\nDREAM THEATER / A Rite Of Passage (Living The Dream: Live In Santiago)\r\nTHE HALO EFFECT / Mechanism Of Loss",
   "start": 1798293600000,
   "end": 1798295400000,
   "seconds": 1800,
+  "description": "▽音楽評論家・伊藤政則がおくる洋楽の最新情報番組",
+  "extra": {
+    "番組内容": "BLACK SABBATH / Paranoid (Live From Back To The Beginning)\r\nSLASH FT. MYLES KENNEDY & THE CONSPIRATORS / Flying Blind\r\nDREAM THEATER / A Rite Of Passage (Living The Dream: Live In Santiago)\r\nTHE HALO EFFECT / Mechanism Of Loss"
+  },
   "channel": {
     "type": "GR",
     "channel": "31",

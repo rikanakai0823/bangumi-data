@@ -1,12 +1,16 @@
 {
   "id": "381f5ksa2g",
   "category": "information",
-  "title": "紅白なび",
-  "fullTitle": "紅白なび🈑",
-  "detail": "",
+  "title": "紅白なび（４）４２年ぶりの出場！高田みづえ",
+  "fullTitle": "紅白なび（４）４２年ぶりの出場！高田みづえ🈑",
+  "detail": "◇出演者\n【出演】高田みづえ",
   "start": 1798112580000,
   "end": 1798112700000,
   "seconds": 120,
+  "description": "",
+  "extra": {
+    "出演者": "【出演】高田みづえ"
+  },
   "channel": {
     "type": "GR",
     "channel": "27",
@@ -18,7 +22,7 @@
     "n": 0
   },
   "subTitle": "",
-  "episode": 1,
+  "episode": 4,
   "flags": [
     "字"
   ]
