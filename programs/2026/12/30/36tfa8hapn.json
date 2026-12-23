@@ -1,12 +1,17 @@
 {
   "id": "36tfa8hapn",
   "category": "anime",
-  "title": "番組内容未定",
-  "fullTitle": "番組内容未定",
-  "detail": " ",
+  "title": "探偵はもう、死んでいる。Season2　＃13",
+  "fullTitle": "探偵はもう、死んでいる。Season2　＃13🈡",
+  "detail": "これは再び探偵を取り戻すまでの、長い長い、目も眩むような物語。\n◇出演者\n【君塚君彦】長井新\r\n【シエスタ】宮下早紀\r\n【夏凪渚】竹達彩奈\r\n【斎川唯】高尾奏音\r\n【シャーロット・有坂・アンダーソン】白砂沙帆\r\n【加瀬風靡】渕上舞\r\n【ヘル】花守ゆみり\r\n【アリシア】長縄まりあ\r\n【コウモリ】松岡禎丞\r\n【ノーチェス】宮下早紀\r\n【ミア・ウィットロック】小宮山あかり\r\n【スカーレット】岡本信彦\n◇おしらせ\n【公式サイト】https://tanmoshi-anime.jp/Season2/\r\n【公式X】https://x.com/tanteiwamou_\r\n【公式TikTok】https://www.tiktok.com/@tanmoshi_anim",
   "start": 1798637400000,
   "end": 1798641000000,
   "seconds": 3600,
+  "description": "これは再び探偵を取り戻すまでの、長い長い、目も眩むような物語。",
+  "extra": {
+    "出演者": "【君塚君彦】長井新\r\n【シエスタ】宮下早紀\r\n【夏凪渚】竹達彩奈\r\n【斎川唯】高尾奏音\r\n【シャーロット・有坂・アンダーソン】白砂沙帆\r\n【加瀬風靡】渕上舞\r\n【ヘル】花守ゆみり\r\n【アリシア】長縄まりあ\r\n【コウモリ】松岡禎丞\r\n【ノーチェス】宮下早紀\r\n【ミア・ウィットロック】小宮山あかり\r\n【スカーレット】岡本信彦",
+    "おしらせ": "【公式サイト】https://tanmoshi-anime.jp/Season2/\r\n【公式X】https://x.com/tanteiwamou_\r\n【公式TikTok】https://www.tiktok.com/@tanmoshi_anim"
+  },
   "channel": {
     "type": "GR",
     "channel": "16",
@@ -18,6 +23,8 @@
     "n": 33
   },
   "subTitle": "",
-  "episode": 1,
-  "flags": []
+  "episode": 13,
+  "flags": [
+    "終"
+  ]
 }
