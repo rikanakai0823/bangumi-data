@@ -1,12 +1,16 @@
 {
   "id": "36h6jr1gqg",
-  "category": "etc",
-  "title": "ＴＶショッピング",
-  "fullTitle": "ＴＶショッピング🅂",
-  "detail": "",
+  "category": "information",
+  "title": "ＴＶショッピング・ダイレクトテレショップ",
+  "fullTitle": "ＴＶショッピング・ダイレクトテレショップ🅂",
+  "detail": "◇番組内容\nビストロの達人　和の匠エディション　０１２０－５１５１－２２",
   "start": 1798588800000,
   "end": 1798590600000,
   "seconds": 1800,
+  "description": "",
+  "extra": {
+    "番組内容": "ビストロの達人　和の匠エディション　０１２０－５１５１－２２"
+  },
   "channel": {
     "type": "GR",
     "channel": "32",
