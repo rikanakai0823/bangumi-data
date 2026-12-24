@@ -1,0 +1,23 @@
+{
+  "id": "381sxriy65",
+  "category": "sports",
+  "title": "年またぎスポーツ祭り",
+  "fullTitle": "年またぎスポーツ祭り",
+  "detail": "年末年始はスポーツ番組が盛りだくさん！24日は『SASUKE2026』！24日は『ニノチョコマッチ』元日は駅伝日本一決定戦『ニューイヤー駅伝2027』",
+  "start": 1798137300000,
+  "end": 1798137900000,
+  "seconds": 600,
+  "channel": {
+    "type": "GR",
+    "channel": "22",
+    "name": "ＴＢＳ２",
+    "id": "1i5727t",
+    "sid": 1049,
+    "nid": 32739,
+    "hasLogoData": true,
+    "n": 24
+  },
+  "subTitle": "",
+  "episode": 1,
+  "flags": []
+}
