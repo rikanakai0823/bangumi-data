@@ -3,10 +3,14 @@
   "category": "news",
   "title": "ｎｅｗｓ　ｅｖｅｒｙ．",
   "fullTitle": "ｎｅｗｓ　ｅｖｅｒｙ．🈑",
-  "detail": "",
+  "detail": "ニュースを分かりやすく、いち早く…ネットの話題＆流行＆スポーツ＆芸能＆グルメからお得な生活情報まで満載！！\n◇番組内容\n【番組ＨＰ】　https://www.ntv.co.jp/every/\r\n\r\n【番組Ｘ】　https://x.com/ntvnewsevery\r\n\r\n※放送内容を変更する場合があります。ご了承ください。",
   "start": 1798786800000,
   "end": 1798790400000,
   "seconds": 3600,
+  "description": "ニュースを分かりやすく、いち早く…ネットの話題＆流行＆スポーツ＆芸能＆グルメからお得な生活情報まで満載！！",
+  "extra": {
+    "番組内容": "【番組ＨＰ】　https://www.ntv.co.jp/every/\r\n\r\n【番組Ｘ】　https://x.com/ntvnewsevery\r\n\r\n※放送内容を変更する場合があります。ご了承ください。"
+  },
   "channel": {
     "type": "GR",
     "channel": "25",
