@@ -5,8 +5,8 @@
   "fullTitle": "ニュース🈑",
   "detail": "",
   "start": 1798350900000,
-  "end": 1798351200000,
-  "seconds": 300,
+  "end": 1798350900001,
+  "seconds": 0.001,
   "channel": {
     "type": "GR",
     "channel": "27",
