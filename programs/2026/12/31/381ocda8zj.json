@@ -1,0 +1,25 @@
+{
+  "id": "381ocda8zj",
+  "category": "news",
+  "title": "ｎｅｗｓ　ｅｖｅｒｙ．",
+  "fullTitle": "ｎｅｗｓ　ｅｖｅｒｙ．🈑",
+  "detail": "最新のニュースとスポーツ、気になる新年の気象情報をお伝えします",
+  "start": 1798700700000,
+  "end": 1798702200000,
+  "seconds": 1500,
+  "channel": {
+    "type": "GR",
+    "channel": "25",
+    "name": "日テレ２",
+    "id": "1i54x1t",
+    "sid": 1041,
+    "nid": 32738,
+    "hasLogoData": true,
+    "n": 17
+  },
+  "subTitle": "",
+  "episode": 1,
+  "flags": [
+    "字"
+  ]
+}
