@@ -1,0 +1,25 @@
+{
+  "id": "36h6jr3lzc",
+  "category": "theater",
+  "title": "新春狂言２０２７",
+  "fullTitle": "新春狂言２０２７🅂",
+  "detail": "延命袋・筑紫奥",
+  "start": 1798779600000,
+  "end": 1798782900000,
+  "seconds": 3300,
+  "channel": {
+    "type": "GR",
+    "channel": "32",
+    "name": "テレ玉１",
+    "id": "1hes13t",
+    "sid": 29753,
+    "nid": 32295,
+    "hasLogoData": true,
+    "n": 13
+  },
+  "subTitle": "",
+  "episode": 1,
+  "flags": [
+    "S"
+  ]
+}
