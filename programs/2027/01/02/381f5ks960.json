@@ -4,9 +4,9 @@
   "title": "ニュース・気象情報",
   "fullTitle": "ニュース・気象情報🈑",
   "detail": "",
-  "start": 1798851600000,
+  "start": 1798851180000,
   "end": 1798851900000,
-  "seconds": 300,
+  "seconds": 720,
   "channel": {
     "type": "GR",
     "channel": "27",
